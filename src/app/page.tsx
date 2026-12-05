@@ -1,3 +1,9 @@
+import { UpcomingLessons } from "../components/lessons/UpcomingLessons";
+
 export default function Page() {
-  return <div>Dashboard</div>;
+  return (
+    <div>
+      <UpcomingLessons />
+    </div>
+  );
 }

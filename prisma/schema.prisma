@@ -5,7 +5,12 @@ generator client {
 
 datasource db {
   provider = "postgresql"
-  // url больше не указывается здесь
+}
+
+enum LessonStatus {
+  PLANNED
+  DONE
+  CANCELED
 }
 
 model Student {
@@ -24,9 +29,11 @@ model Lesson {
   startsAt  DateTime
   duration  Int      @default(60) // минуты
   isDone    Boolean  @default(false)
+  status    LessonStatus   @default(PLANNED)
 
   studentId String
   student   Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
 
   @@index([studentId])
 }
+
