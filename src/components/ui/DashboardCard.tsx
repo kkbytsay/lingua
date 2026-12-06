@@ -6,7 +6,7 @@ import { EIconNames } from "@/src/lib/icons";
 interface IProps {
   title: string;
   count: string | number;
-  subcount: number;
+  subcount: React.ReactNode;
   icon: EIconNames;
 }
 
@@ -38,9 +38,7 @@ export async function DashboardCard({ title, count, subcount, icon }: IProps) {
           >
             {count}
           </Typography>
-          <Typography variant="body2" sx={{ marginTop: "10px" }}>
-            {subcount} за месяц
-          </Typography>
+          {subcount}
         </Box>
         <Icon name={icon} />
       </Box>

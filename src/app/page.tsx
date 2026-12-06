@@ -1,7 +1,8 @@
 import { Suspense } from "react";
 import { UpcomingLessons } from "../components/lessons/UpcomingLessons";
-import { Typography } from "@mui/material";
+import { Box, Typography } from "@mui/material";
 import { StudentsCount } from "../components/students/StudentsCount";
+import { LessonsCount } from "../components/lessons/LessonsCount";
 
 export default function Page() {
   return (
@@ -16,9 +17,14 @@ export default function Page() {
       <Typography variant="body1">
         Добрый день, Анна! Вот что происходит сегодня.
       </Typography>
-      <Suspense fallback={<p>Загрузка данных...</p>}>
-        <StudentsCount />
-      </Suspense>
+      <Box sx={{ display: "flex", gap: "20px" }}>
+        <Suspense fallback={<p>Загрузка данных...</p>}>
+          <StudentsCount />
+        </Suspense>
+        <Suspense fallback={<p>Загрузка данных...</p>}>
+          <LessonsCount />
+        </Suspense>
+      </Box>
 
       <Suspense fallback={<p>Загрузка данных...</p>}>
         <UpcomingLessons />
