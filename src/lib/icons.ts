@@ -5,4 +5,5 @@ export enum EIconNames {
   lessonsLibrary = "lessonsLibrary",
   rewardShop = "rewardShop",
   achievement = "achievement",
+  usersIcon = "usersIcon",
 }
