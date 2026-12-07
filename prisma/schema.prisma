@@ -13,6 +13,18 @@ enum LessonStatus {
   CANCELED
 }
 
+enum ExerciseType {
+  FLASHCARD          
+  MULTIPLE_CHOICE    
+  FILL_IN_THE_BLANK  
+  MATCHING           
+  SENTENCE_BUILDER   
+  TRANSLATION        
+  DICTATION          
+  SPEAKING           
+  OPEN_WRITING       
+}
+
 model Student {
   id        String   @id @default(cuid())
   email     String   @unique
@@ -22,6 +34,8 @@ model Student {
 
   lessons   Lesson[]
 }
+
+
 
 model Lesson {
   id        String   @id @default(cuid())
@@ -35,5 +49,19 @@ model Lesson {
   student   Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
 
   @@index([studentId])
+  exercises Exsercise[]
 }
 
+model Exsercise {
+  id       String       @id @default(cuid())
+  title    String
+  type     ExerciseType
+  isDone   Boolean      @default(false)
+  status   LessonStatus @default(PLANNED)
+
+  // Связь с уроком
+  lessonId String
+  lesson   Lesson       @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+
+  @@index([lessonId])
+}
