@@ -120,12 +120,12 @@ async function main() {
     };
   });
 
-  await prisma.exsercise.createMany({ data: exercises });
+  await prisma.exercise.createMany({ data: exercises });
 
   const [studentCount, lessonCount, exerciseCount] = await Promise.all([
     prisma.student.count(),
     prisma.lesson.count(),
-    prisma.exsercise.count(),
+    prisma.exercise.count(),
   ]);
   console.log(
     `Готово: ${studentCount} учеников, ${lessonCount} уроков, ${exerciseCount} упражнений.`,
