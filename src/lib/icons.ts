@@ -7,4 +7,5 @@ export enum EIconNames {
   achievement = "achievement",
   studentsCardIcon = "studentsCardIcon",
   lessonsCardIcon = "lessonsCardIcon",
+  exerciseCardIcon = "exerciseCardIcon",
 }

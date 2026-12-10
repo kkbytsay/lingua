@@ -3,6 +3,7 @@ import { UpcomingLessons } from "../components/lessons/UpcomingLessons";
 import { Box, Typography } from "@mui/material";
 import { StudentsCount } from "../components/students/StudentsCount";
 import { LessonsCount } from "../components/lessons/LessonsCount";
+import { ExerciseCount } from "../components/exercise/ExerciseCount";
 
 export default function Page() {
   return (
@@ -23,6 +24,9 @@ export default function Page() {
         </Suspense>
         <Suspense fallback={<p>Загрузка данных...</p>}>
           <LessonsCount />
+        </Suspense>
+        <Suspense fallback={<p>Загрузка данных...</p>}>
+          <ExerciseCount />
         </Suspense>
       </Box>
 

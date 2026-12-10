@@ -152,6 +152,35 @@ export const ICONS = {
       </defs>
     </svg>
   ),
+  exerciseCardIcon: () => (
+    <svg
+      width="40"
+      height="40"
+      viewBox="0 0 40 40"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <g>
+        <path
+          transform="matrix(1 0 0 1 0 0)"
+          d="M12 0L28 0C34.627 0 40 5.373 40 12L40 12L40 28C40 34.627 34.627 40 28 40L28 40L12 40C5.373 40 0 34.627 0 28L0 28L0 12C0 5.373 5.373 0 12 0L12 0Z"
+          fill="#FEF3C7"
+        />
+        <g clip-path="url(#clip1)">
+          <path
+            transform="matrix(1 0 0 1 10 10)"
+            d="M17.5 0L2.5 0C1.125 0 0 0.9 0 2L0 18C0 19.1 1.125 20 2.5 20L17.5 20C18.875 20 20 19.1 20 18L20 2C20 0.9 18.875 0 17.5 0ZM2.5 2L8.75 2L8.75 10L5.625 8.5L2.5 10L2.5 2Z"
+            fill="#B45309"
+          />
+        </g>
+      </g>
+      <defs>
+        <clipPath id="clip1">
+          <path d="M12 0L28 0C34.627 0 40 5.373 40 12L40 12L40 28C40 34.627 34.627 40 28 40L28 40L12 40C5.373 40 0 34.627 0 28L0 28L0 12C0 5.373 5.373 0 12 0L12 0Z" />
+        </clipPath>
+      </defs>
+    </svg>
+  ),
 } as const;
 
 export type IconName = keyof typeof ICONS;
