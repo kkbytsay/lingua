@@ -1,4 +1,4 @@
-import SearchField from "@/src/components/shared/SearchField";
+import SearchField from "@/src/components/search/SearchField";
 import { Sidebar } from "@/src/components/shared/Sidebar";
 import { Box } from "@mui/material";
 
@@ -27,6 +27,9 @@ export default function DashboardLayout({
             height: 64,
             flexShrink: 0,
             borderBottom: "1px solid #E2E8F0",
+            display: "flex",
+            alignItems: "center",
+            px: 3,
           }}
         >
           <SearchField />

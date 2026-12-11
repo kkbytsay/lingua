@@ -12,7 +12,7 @@ export async function ExerciseCount() {
   const { total, drafts } = await getExercisesCount();
   const subcount = (
     <Typography variant="body2" sx={{ marginTop: "10px" }}>
-      {drafts} черновиков
+      {drafts} в статусе черновик
     </Typography>
   );
   return (
